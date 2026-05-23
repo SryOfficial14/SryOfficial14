@@ -18,14 +18,6 @@ Saya seorang pengembang (*developer*) dan desainer digital yang berbasis di Riau
 
 ---
 
-## 🚀 Proyek & Bisnis Saya
-
-* **MCorp:** Layanan profesional untuk *mapping* objek, desain interior game, serta solusi IT terintegrasi.
-* **SBRFCom:** Tim kolaboratif yang bergerak di bidang layanan teknis IT, pengembangan aplikasi, dan kewirausahaan mahasiswa.
-* **SRYCom:** Toko digital penyedia perangkat keras komputer dan kebutuhan teknologi.
-
----
-
 ## 📫 Hubungi Saya
 
 Tertarik untuk berkolaborasi dalam proyek pengembangan web, aplikasi desktop, otomatisasi VBA, atau desain grafis? Jangan ragu untuk menghubungi saya:
